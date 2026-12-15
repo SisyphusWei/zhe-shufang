@@ -1,0 +1,110 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>哲书房 — 读哲学书，查哲学资料，带读讨论</title>
+  <meta name="description" content="从原文出发读西方哲学：11 部经典书目、30 个核心概念、共读论坛与视频导读，把难懂的问题慢慢读清楚。" />
+  <meta name="theme-color" content="#FAF9F6" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="哲书房" />
+  <meta property="og:title" content="哲书房 — 读哲学书，查哲学资料，带读讨论" />
+  <meta property="og:description" content="从原文出发读西方哲学：11 部经典书目、30 个核心概念、共读论坛与视频导读，把难懂的问题慢慢读清楚。" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1200&q=70" />
+  <meta name="twitter:card" content="summary_large_image" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;600;700;900&family=Noto+Sans+SC:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/style.css?v=20261217" />
+<script src="assets/theme.js"></script>
+</head>
+<body data-page="home">
+  <header class="site-header" id="site-header"></header>
+
+  <main>
+    <!-- 全屏 Hero：背景视差 + 逐字标题 -->
+    <section class="hero-full">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-media">
+          <div class="hero-mouse">
+            <div class="hero-slide is-active" style="background-image:url('https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=2400&q=80')"></div>
+            <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1544967082-d9d25d867d66?auto=format&fit=crop&w=2400&q=80')"></div>
+            <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=2400&q=80')"></div>
+            <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=2400&q=80')"></div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-inner container">
+        <span class="eyebrow">PHILOSOPHY, SLOWLY</span>
+        <h1 class="display" id="hero-title">读哲学书，查哲学资料，带读讨论</h1>
+        <p class="hero-sub">从原文出发，把难懂的问题慢慢读清楚。</p>
+        <form class="search" action="search.html" method="get" role="search">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+          <input type="search" name="q" aria-label="搜索哲学资料" placeholder="搜索书名、概念、哲学家……" />
+          <button type="submit" class="btn btn-primary">搜索</button>
+          <div class="search-suggest" id="search-suggest" hidden></div>
+        </form>
+        <div class="hot-keys">大家在搜：<a href="concept.html">无知之知</a><a href="book.html?book=republic">理想国</a><a href="chapter.html?book=republic&amp;chapter=6">洞穴比喻</a><a href="book.html?book=groundwork">绝对命令</a></div>
+      </div>
+      <div class="hero-scroll" aria-hidden="true">向下滚动 ↓</div>
+    </section>
+
+    <section class="editorial container" id="reading">
+      <div class="editorial-no" data-reveal>01</div>
+      <div class="editorial-body">
+        <div class="editorial-head" data-reveal>
+          <span class="eyebrow">READING TOGETHER</span>
+          <h2>正在<em>共读</em></h2>
+          <p>同一本书，不同的人，读出不同的重量。本周的进度与领读都写在这里。</p>
+        </div>
+        <!-- 内容由 assets/data.js 从 data/books.json 渲染 -->
+        <div class="grid-3" id="reading-grid" data-reveal></div>
+        <a class="link-more" href="forum.html" data-reveal>进入共读板块 →</a>
+      </div>
+    </section>
+
+    <section class="editorial container" id="concepts">
+      <div class="editorial-no" data-reveal>02</div>
+      <div class="editorial-body">
+        <div class="editorial-head" data-reveal>
+          <span class="eyebrow">CONCEPT CARDS</span>
+          <h2>热门<em>概念</em></h2>
+          <p>先抓住一句话定义，再顺着原文、误解与讨论慢慢展开。</p>
+        </div>
+        <!-- 内容由 assets/data.js 从 data/concepts.json 渲染 -->
+        <div class="grid-2" id="concept-grid" data-reveal></div>
+        <a class="link-more" href="concepts.html" data-reveal>查看全部概念卡 →</a>
+      </div>
+    </section>
+
+    <!-- 每日金句：黑底大字，每天一条，可手动换一句 -->
+    <section class="daily-quote" id="daily-quote" aria-live="polite" aria-label="每日金句">
+      <div class="container quote-inner">
+        <span class="eyebrow">DAILY FRAGMENT</span>
+        <blockquote id="quote-text">正在载入今日金句……</blockquote>
+        <div class="quote-foot">
+          <span id="quote-author"></span>
+          <span id="quote-source"></span>
+        </div>
+        <button class="quote-next" id="quote-next" type="button">换一句 ↻</button>
+      </div>
+    </section>
+
+    <!-- 哲学核心词云：点击直达全站搜索结果 -->
+    <section class="tag-cloud container" id="tag-cloud" aria-labelledby="tag-cloud-title">
+      <span class="eyebrow">WORD CLOUD</span>
+      <h2 id="tag-cloud-title">哲学核心词云</h2>
+      <p>点一个词，看看它在整座书房里出现的地方。</p>
+      <div class="tag-cloud-body" id="tag-cloud-body"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+  <script src="assets/partials.js"></script>
+  <script src="assets/data.js?v=20261217"></script>
+  <script src="assets/main.js?v=20261217"></script>
+</body>
+</html>
+

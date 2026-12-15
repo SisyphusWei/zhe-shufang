@@ -1,0 +1,29 @@
+{
+  "republic": {
+    "title": "理想国",
+    "note": "本卷为精读整理版：依原文论证顺序重述，标注 Stephanus 页码，非逐字译本。",
+    "updated": "2026-12-14",
+    "chapters": [
+      {
+        "id": "ch-01",
+        "title": "一、比雷埃夫斯的黄昏",
+        "file": "assets/books/republic/01.txt"
+      },
+      {
+        "id": "ch-02",
+        "title": "二、玻勒马霍斯：助友与害敌",
+        "file": "assets/books/republic/02.txt"
+      },
+      {
+        "id": "ch-03",
+        "title": "三、色拉叙马霍斯：正义是强者的利益",
+        "file": "assets/books/republic/03.txt"
+      },
+      {
+        "id": "ch-04",
+        "title": "四、功能论证与未决的追问",
+        "file": "assets/books/republic/04.txt"
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+# 部署时无需上传的本地/编辑器产物
+.screenshots/
+.trae-html-share-packages/
+@vite/
+node_modules/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini

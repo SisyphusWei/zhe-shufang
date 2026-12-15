@@ -1,0 +1,107 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>论坛 — 哲书房</title>
+  <meta name="description" content="哲书房共读论坛：共读一本书、概念问答、观点交锋与视频讨论，和同好一起把问题读深。" />
+  <meta name="theme-color" content="#FAF9F6" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="哲书房" />
+  <meta property="og:title" content="论坛 — 哲书房" />
+  <meta property="og:description" content="哲书房共读论坛：共读一本书、概念问答、观点交锋与视频讨论，和同好一起把问题读深。" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1200&q=70" />
+  <meta name="twitter:card" content="summary_large_image" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;600;700;900&family=Noto+Sans+SC:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/style.css" />
+<script src="assets/theme.js"></script>
+</head>
+<body data-page="forum">
+  <header class="site-header" id="site-header"></header>
+
+  <main class="container">
+    <div class="breadcrumb"><a href="index.html">首页</a><span class="sep">/</span><span>论坛</span></div>
+
+    <section style="padding:16px 0 24px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
+      <h1 style="font-size:26px;">论坛</h1>
+      <button class="btn btn-primary" id="open-post">＋ 发帖</button>
+    </section>
+
+    <div class="forum-layout">
+      <!-- 左侧：板块列表 -->
+      <aside class="board-list">
+        <h3>板块导航</h3>
+        <!-- 板块与计数由 assets/data.js 从 data/forum.json 渲染 -->
+        <div id="board-items"></div>
+
+        <div class="sidebar-block">
+          <h3>筛选器</h3>
+          <div class="sidebar-filter">
+            <div>
+              <label for="filter-book">按书</label>
+              <select id="filter-book">
+                <option value="">全部书</option>
+                <option value="申辩篇">申辩篇</option>
+              </select>
+            </div>
+            <div>
+              <label for="filter-concept">按概念</label>
+              <select id="filter-concept">
+                <option value="">全部概念</option>
+                <option value="无知之知">无知之知</option>
+                <option value="诘问法">诘问法</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- 右侧：帖子列表（内容由 data/forum.json 渲染） -->
+      <section>
+        <div class="topic-banner" id="topic-banner" hidden></div>
+        <div id="thread-list"></div>
+      </section>
+    </div>
+  </main>
+
+  <!-- 发起讨论 弹窗 -->
+  <div class="modal-overlay" id="post-modal">
+    <div class="modal" role="dialog" aria-modal="true">
+      <h3>发起讨论</h3>
+      <form id="post-form-modal">
+        <div class="form-field">
+          <label>标题</label>
+          <input type="text" name="title" placeholder="一句话说清你想讨论的问题" required />
+        </div>
+        <div class="form-field">
+          <label>分类</label>
+          <select name="board" required>
+            <option value="">请选择板块</option>
+            <option value="read">共读一本书</option>
+            <option value="qa">概念问答</option>
+            <option value="debate">观点交锋</option>
+            <option value="video">视频讨论</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label>正文</label>
+          <textarea name="body" placeholder="写下你的想法、疑问或引用的原文……" required></textarea>
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-ghost" id="close-post">取消</button>
+          <button type="submit" class="btn btn-primary">发布</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <footer class="site-footer" id="site-footer"></footer>
+  <script src="assets/partials.js"></script>
+  <script src="assets/data.js?v=20261217"></script>
+  <script src="assets/main.js?v=20261217"></script>
+</body>
+</html>
+

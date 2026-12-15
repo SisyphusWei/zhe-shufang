@@ -1,0 +1,95 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>发帖 — 哲书房</title>
+  <meta name="description" content="发起一个新的哲学讨论：选择板块，写下你的问题、引文与思考。" />
+  <meta name="theme-color" content="#FAF9F6" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="哲书房" />
+  <meta property="og:title" content="发帖 — 哲书房" />
+  <meta property="og:description" content="发起一个新的哲学讨论：选择板块，写下你的问题、引文与思考。" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1200&q=70" />
+  <meta name="twitter:card" content="summary_large_image" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;600;700;900&family=Noto+Sans+SC:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/style.css?v=20261217" />
+<script src="assets/theme.js"></script>
+</head>
+<body data-page="forum">
+  <header class="site-header" id="site-header"></header>
+
+  <main class="container" style="max-width:760px;">
+    <div class="breadcrumb"><a href="index.html">首页</a><span class="sep">/</span><a href="forum.html">论坛</a><span class="sep">/</span><span>发帖</span></div>
+
+    <section style="padding:8px 0 24px;">
+      <h1 style="font-size:26px;">发起一个讨论</h1>
+      <div style="color:var(--muted);font-size:13px;margin-top:4px;">按模板填写，方便他人理解你的上下文。带 * 为必填。</div>
+    </section>
+
+    <form class="card form" id="post-form" onsubmit="return false;" style="margin-bottom:48px;">
+      <div class="form-field">
+        <label>板块 *</label>
+        <select name="board" required>
+          <option value="">请选择板块</option>
+          <option>共读一本书</option>
+          <option>概念 / 原文问答</option>
+          <option>观点交锋</option>
+          <option>视频讨论</option>
+        </select>
+      </div>
+
+      <div class="form-field">
+        <label>标题 *</label>
+        <input type="text" name="title" placeholder="一句话说清你想讨论的问题" required />
+      </div>
+
+      <div style="font-family:var(--font-serif);font-size:15px;font-weight:600;padding-top:6px;border-top:1px solid var(--border);">
+        发帖模板（按以下字段填写）
+      </div>
+
+      <div class="form-field">
+        <label>我读的书 / 章节 * <span class="hint">例：《纯粹理性批判》先验感性论，B33–B73</span></label>
+        <input type="text" name="book" placeholder="书名 + 章节/页码" required />
+      </div>
+
+      <div class="form-field">
+        <label>我引的原文 <span class="hint">尽量附上书名、章节与页码</span></label>
+        <textarea name="quote" placeholder="在此粘贴或录入原文，并注明出处页码……"></textarea>
+      </div>
+
+      <div class="form-field">
+        <label>我的理解 * <span class="hint">你目前是怎么理解这段的</span></label>
+        <textarea name="understanding" placeholder="写下你的理解，哪怕是初步的……" required></textarea>
+      </div>
+
+      <div class="form-field">
+        <label>我卡住的地方 * <span class="hint">具体哪里读不通、想不通</span></label>
+        <textarea name="blocked" placeholder="描述你卡住的点，越具体越好……" required></textarea>
+      </div>
+
+      <div class="form-field">
+        <label>我查过的资料 <span class="hint">已查的二手文献、导读视频等，避免重复劳动</span></label>
+        <textarea name="refs" placeholder="列出你已查阅的资料……"></textarea>
+      </div>
+
+      <div style="display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap;margin-top:6px;">
+        <a class="btn btn-ghost" href="forum.html">取消</a>
+        <button type="submit" class="btn btn-primary" id="submit-btn">发布</button>
+      </div>
+
+      <div id="post-msg" style="display:none;padding:10px 14px;background:var(--accent-soft);color:var(--accent);border-radius:var(--radius);font-size:13px;">
+        已发布（演示）。返回 <a href="forum.html" style="text-decoration:underline;">论坛列表</a>。
+      </div>
+    </form>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+  <script src="assets/partials.js"></script>
+  <script src="assets/main.js?v=20261217"></script>
+</body>
+</html>
+

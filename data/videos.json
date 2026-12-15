@@ -1,0 +1,53 @@
+{
+  "updated": "2026-12-12",
+  "videos": [
+    {
+      "id": "v-ignorance",
+      "title": "苏格拉底的“无知之知”",
+      "desc": "从德尔斐神谕到诘问法",
+      "duration": "12:40",
+      "cover": "https://images.unsplash.com/photo-1554188248-986adbb73be4?auto=format&fit=crop&w=800&q=70",
+      "href": "concept.html?id=socratic-ignorance"
+    },
+    {
+      "id": "v-cogito",
+      "title": "笛卡尔为什么先怀疑一切？",
+      "desc": "普遍怀疑不是悲观，而是方法",
+      "duration": "16:08",
+      "cover": "https://images.unsplash.com/photo-1544967082-d9d25d867d66?auto=format&fit=crop&w=800&q=70",
+      "href": "concept.html?id=cogito"
+    },
+    {
+      "id": "v-ci",
+      "title": "定言命令的三种表述",
+      "desc": "普遍法则、目的自身与自律",
+      "duration": "14:32",
+      "cover": "https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=70",
+      "href": "concept.html?id=categorical-imperative"
+    },
+    {
+      "id": "v-master-slave",
+      "title": "黑格尔的主奴辩证法",
+      "desc": "为承认而斗争，以及劳动的意义",
+      "duration": "21:05",
+      "cover": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70",
+      "href": "concept.html?id=master-slave"
+    },
+    {
+      "id": "v-ubermensch",
+      "title": "尼采：上帝之死与超人",
+      "desc": "价值崩塌之后，人如何自我超越",
+      "duration": "19:47",
+      "cover": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=800&q=70",
+      "href": "concept.html?id=ubermensch"
+    },
+    {
+      "id": "v-death",
+      "title": "海德格尔：向死而生的日常",
+      "desc": "从沉沦到本真存在",
+      "duration": "23:18",
+      "cover": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70",
+      "href": "concept.html?id=being-toward-death"
+    }
+  ]
+}

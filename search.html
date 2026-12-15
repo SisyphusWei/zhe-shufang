@@ -1,0 +1,58 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>搜索 — 哲书房</title>
+  <meta name="description" content="全站搜索哲书房的书目、概念与论坛帖子，支持拼音与错字容错。" />
+  <meta name="theme-color" content="#FAF9F6" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="哲书房" />
+  <meta property="og:title" content="搜索 — 哲书房" />
+  <meta property="og:description" content="全站搜索哲书房的书目、概念与论坛帖子，支持拼音与错字容错。" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1200&q=70" />
+  <meta name="twitter:card" content="summary_large_image" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;600;700;900&family=Noto+Sans+SC:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/style.css?v=20261217" />
+<script src="assets/theme.js"></script>
+</head>
+<body data-page="home">
+  <header class="site-header" id="site-header"></header>
+
+  <main class="container">
+    <div class="breadcrumb"><a href="index.html">首页</a><span class="sep">/</span><span>搜索</span></div>
+
+    <section class="hero" style="padding-bottom:24px;">
+      <form class="search" action="search.html" method="get" role="search">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="search" name="q" id="q" aria-label="搜索哲学资料" placeholder="搜索书名、概念、哲学家……" />
+        <button type="submit" class="btn btn-primary">搜索</button>
+        <div class="search-suggest" id="search-suggest" hidden></div>
+      </form>
+    </section>
+
+    <section class="section-tight">
+      <div class="section-heading compact">
+        <h2 id="result-title">搜索结果</h2>
+        <span class="link-more" id="result-count"></span>
+      </div>
+      <!-- 检索结果由 assets/main.js 读取 data/*.json 后按书籍 / 概念 / 帖子分组渲染 -->
+      <div id="results"></div>
+      <p class="search-empty" id="empty" hidden></p>
+      <div id="hot-block">
+        <div class="section-heading compact"><h2>热门检索</h2><a class="link-more" href="books.html">全部书目 →</a></div>
+        <div id="hot-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+  <script src="assets/partials.js"></script>
+  <script src="assets/data.js?v=20261217"></script>
+  <script src="assets/main.js?v=20261217"></script>
+</body>
+</html>
+

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="哲书房">
+  <rect width="64" height="64" rx="14" fill="#1A1A1A"/>
+  <path d="M18 17h28M32 17v30M20 50h24" fill="none" stroke="#D4AF37" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="45" cy="21" r="3" fill="#D4AF37"/>
+</svg>
